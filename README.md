@@ -85,6 +85,10 @@ prompt pack gives you words. This gives your agent (or your team) the
 is backed by a sample page you can open and inspect, not a screenshot of
 someone else's work.
 
+## Live demo — see the designs running, not code
+
+**▶ [Open the live samples](https://desiresofttech-svg.github.io/desire-ui-ux-skill/)** · [Homepage](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/homepage.html) · [Dashboard](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/dashboard.html) · [Login/Register](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/auth.html) · [Components](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/components.html) · [Playground](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/playground.html) · [E-commerce](https://desiresofttech-svg.github.io/desire-ui-ux-skill/examples/ecommerce.html)
+
 ## Samples (open in any browser, no build step)
 
 | Sample | File |
