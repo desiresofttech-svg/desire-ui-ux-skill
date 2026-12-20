@@ -80,3 +80,24 @@ th{font-size:.72rem;letter-spacing:.07em}
 .icon svg,.nav-icon{width:1.35rem;height:1.35rem;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .rule{border:0;border-top:1px solid var(--border);margin:0}
+
+/* ---- mobile safety (checked at 360-430px) ---- */
+html,body{overflow-x:hidden}
+img,canvas,video,svg{max-width:100%}
+.grid>*,.auth>*,.play>*,.split>*,.shop-head>*{min-width:0}
+.table-scroll{max-width:100%}
+pre{max-width:100%}
+@media (max-width:640px){
+  .wrap{padding:0 .875rem}
+  .nav{gap:.6rem;padding:.7rem .875rem}
+  .logo{font-size:1rem;white-space:nowrap}
+  .nav .btn{padding:.5rem .8rem;font-size:.875rem;white-space:nowrap}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:minmax(0,1fr)}
+  .card{padding:1rem}
+  h1{font-size:1.9rem}
+  .btn-lg{width:100%}
+  .cta .btn,.cta-row .btn{flex:1 1 100%}
+  th,td{padding:.65rem .75rem}
+  .toast{left:1rem;right:1rem}
+  dialog{max-width:calc(100vw - 2rem)}
+}
