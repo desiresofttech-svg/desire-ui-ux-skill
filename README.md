@@ -2,6 +2,19 @@
   <img src="assets/banner.svg" alt="Desire UI/UX Skill — professional-grade UX process for AI coding agents" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://desiresofttechbd.blogspot.com">
+    <img src="assets/desire-softtech-logo.jpg" alt="Desire Softtech" width="340">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://desiresofttechbd.blogspot.com"><strong>Website</strong></a> ·
+  <a href="https://www.facebook.com/Ziaur.dst"><strong>Facebook</strong></a> ·
+  <a href="https://www.youtube.com/@desiresofttech"><strong>YouTube</strong></a> ·
+  <a href="https://github.com/desiresofttech-svg"><strong>GitHub</strong></a>
+</p>
+
 <h1 align="center">Desire UI/UX Skill</h1>
 
 <p align="center">
@@ -203,4 +216,16 @@ Use it in personal and commercial projects; keep the copyright notice.
 
 ---
 
-<p align="center">Built by <strong>Desire Softtech</strong> · If this skill improves your product's UX, a ⭐ helps others find it.</p>
+<p align="center">
+  <a href="https://desiresofttechbd.blogspot.com">
+    <img src="assets/desire-softtech-logo.jpg" alt="Desire Softtech" width="260">
+  </a><br>
+  <strong>Desire Softtech</strong> — websites, mobile apps, e-commerce, SaaS &amp; AI automation<br>
+  <a href="https://desiresofttechbd.blogspot.com">Website</a> ·
+  <a href="https://www.facebook.com/Ziaur.dst">Facebook</a> ·
+  <a href="https://www.youtube.com/@desiresofttech">YouTube</a> ·
+  <a href="https://github.com/desiresofttech-svg">GitHub</a><br>
+  Founder: <strong>Md. Ziaur Rahman</strong>
+</p>
+
+<p align="center">If this skill improves your product's UX, a ⭐ helps others find it.</p>
