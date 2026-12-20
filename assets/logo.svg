@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Desire UI/UX Skill logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#g)"/>
+  <!-- cursor + frame motif (original artwork) -->
+  <rect x="58" y="58" width="140" height="140" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="8"/>
+  <path d="M105 88 L105 172 L132 148 L148 186 L166 178 L150 142 L188 142 Z" fill="#ffffff"/>
+</svg>

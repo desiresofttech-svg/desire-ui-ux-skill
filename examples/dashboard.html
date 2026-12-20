@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample — Dashboard · Desire UI/UX Skill</title>
+<link rel="stylesheet" href="assets/examples.css">
+<link rel="stylesheet" href="assets/advanced.css">
+<style>
+.layout{display:grid;grid-template-columns:15rem 1fr;min-height:100vh}
+aside{background:#0f172a;color:#cbd5e1;padding:1.25rem 1rem}
+aside .logo{color:#fff} aside nav{margin-top:1.5rem;display:grid;gap:.25rem}
+aside nav a{color:#cbd5e1;text-decoration:none;padding:.65rem .8rem;border-radius:.625rem;font-weight:600}
+aside nav a.active,aside nav a:hover{background:#1e293b;color:#fff}
+main{padding:1.5rem;min-width:0}
+.topbar{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:1.25rem}
+.topbar h1{margin:0;font-size:1.6rem}.topbar .spacer{flex:1}
+.search{max-width:18rem}
+.kpi{font-size:1.9rem;font-weight:800;margin:.2rem 0}
+.delta-up{color:var(--success);font-weight:700}.delta-down{color:var(--danger);font-weight:700}
+.chart{display:flex;align-items:flex-end;gap:.6rem;height:10rem;padding-top:1rem}
+.chart i{flex:1;background:var(--primary);border-radius:.4rem .4rem 0 0;min-height:8%}
+.chart i.alt{background:var(--accent)}
+.split{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin-top:1rem}
+.activity{display:grid;gap:1rem}.activity .row{display:flex;gap:.8rem;align-items:flex-start}
+@media(max-width:860px){.layout{grid-template-columns:1fr}aside{display:none}.split{grid-template-columns:1fr}}
+</style></head><body>
+<div class="layout">
+<aside>
+  <a class="logo" href="homepage.html">Desire <span>UI/UX</span></a>
+  <nav aria-label="Dashboard">
+    <a class="active" href="dashboard.html">Overview</a><a href="#">Orders</a>
+    <a href="#">Customers</a><a href="#">Reports</a><a href="components.html">Components</a>
+    <a href="#">Settings</a>
+  </nav>
+  <p class="small" style="margin-top:2rem;color:#94a3b8">Sample dashboard built with the Desire UI/UX Skill tokens.</p>
+</aside>
+<main>
+  <div class="topbar">
+    <div><h1>Tuesday, 20 December</h1><p class="muted" style="margin:0">Three orders are waiting on a reply, and one invoice is overdue.</p></div>
+    <div class="spacer"></div>
+    <button class="btn btn-ghost" data-cmdk-open>Search <span class="kbd">Ctrl K</span></button>
+    <label class="switch"><input type="checkbox" data-theme-toggle aria-label="Dark mode"><span class="track"></span>Dark</label>
+    <button class="btn btn-primary">+ New order</button>
+  </div>
+
+  <section class="grid grid-4" aria-label="Key metrics">
+    <article class="card"><p class="muted" style="margin:0">Revenue (30 days)</p><p class="kpi count-up" data-count-up="482317" data-prefix="৳">৳4,82,317</p><span class="delta-up">▲ 12.4%</span> <span class="muted small">vs last month</span></article>
+    <article class="card"><p class="muted" style="margin:0">Active orders</p><p class="kpi count-up" data-count-up="1284">1,284</p><span class="delta-up">▲ 8.1%</span> <span class="muted small">96 due today</span></article>
+    <article class="card"><p class="muted" style="margin:0">Conversion</p><p class="kpi count-up" data-count-up="4.6" data-suffix="%">4.6%</p><span class="delta-down">▼ 0.4%</span> <span class="muted small">checkout step 2</span></article>
+    <article class="card"><p class="muted" style="margin:0">UX audit score</p><p class="kpi">92<span class="muted" style="font-size:1rem">/100</span></p><span class="badge badge-success">Healthy</span></article>
+  </section>
+
+  <div class="split">
+    <section class="card" aria-label="Weekly sales chart">
+      <h2 style="margin-top:0">Weekly sales</h2>
+      <p class="muted small">The chart animates once, then rests. A text summary sits under it for screen readers.</p>
+      <canvas class="chart-canvas" data-chart="42,55,48,63,58,74,86,79" role="img" aria-label="Line chart of weekly sales, rising from 42 thousand taka on Monday to a peak of 86 thousand on Sunday"></canvas>
+      <p class="muted small">Mon ৳42k → Sun peak ৳86k · sample data</p>
+    </section>
+    <section class="card activity" aria-label="Recent activity">
+      <h2 style="margin:0">Recent activity</h2>
+      <div class="row"><div class="avatar">ZR</div><div><strong>Ziaur Rahman</strong> approved the homepage design.<br><span class="muted small">12 minutes ago</span></div></div>
+      <div class="row"><div class="avatar">AK</div><div><strong>Ayesha Khan</strong> left 3 comments on checkout.<br><span class="muted small">1 hour ago</span></div></div>
+      <div class="row"><div class="avatar">MH</div><div><strong>Mahmud Hasan</strong> paid invoice #1042.<br><span class="muted small">Yesterday</span></div></div>
+    </section>
+  </div>
+
+  <section style="margin-top:1rem" aria-label="Recent orders">
+    <div style="display:flex;gap:.75rem;align-items:center;flex-wrap:wrap">
+      <h2 style="margin-right:auto">Recent orders</h2>
+      <input id="order-search" type="search" placeholder="Filter by customer or order…" aria-label="Filter orders" style="max-width:16rem">
+      <select id="order-status" aria-label="Filter by status" style="max-width:11rem">
+        <option value="">All statuses</option><option>In design</option><option>In review</option><option>Delivered</option><option>Blocked</option>
+      </select>
+      <label class="switch"><input type="checkbox" id="skeleton-toggle"><span class="track"></span>Loading state</label>
+    </div>
+    <div id="orders-skeleton" hidden aria-hidden="true">
+      <div class="skeleton" style="height:2.6rem;margin:.5rem 0"></div>
+      <div class="skeleton" style="height:2.6rem;margin:.5rem 0"></div>
+      <div class="skeleton" style="height:2.6rem;margin:.5rem 0"></div>
+    </div>
+    <p class="muted small" id="orders-empty" hidden>No orders match that filter. <button class="btn btn-ghost btn-sm" id="orders-clear">Clear filter</button></p>
+    <div class="table-scroll" id="orders-table"><table>
+      <thead><tr><th>Order</th><th>Customer</th><th>Status</th><th class="num">Total</th><th>Due</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>#1048</td><td>Rahim Store</td><td><span class="badge badge-warning">In design</span></td><td class="num">৳45,000</td><td>Dec 28</td><td><a href="#">View</a></td></tr>
+        <tr><td>#1047</td><td>TechShaj</td><td><span class="badge badge-primary">In review</span></td><td class="num">৳72,500</td><td>Dec 24</td><td><a href="#">View</a></td></tr>
+        <tr><td>#1046</td><td>Mr. Clean</td><td><span class="badge badge-success">Delivered</span></td><td class="num">৳18,200</td><td>Dec 20</td><td><a href="#">View</a></td></tr>
+        <tr><td>#1045</td><td>Teeqid</td><td><span class="badge badge-danger">Blocked</span></td><td class="num">৳96,000</td><td>Jan 09</td><td><a href="#">View</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted small">Status chips always carry text — never colour alone. Numbers are right-aligned for scanning.</p>
+  </section>
+</main></div>
+<script src="assets/advanced.js" defer></script>
+<script>
+(function(){
+  var q=document.getElementById("order-search"),s=document.getElementById("order-status"),
+      rows=[].slice.call(document.querySelectorAll("#orders-table tbody tr")),
+      empty=document.getElementById("orders-empty");
+  function filter(){
+    var text=q.value.toLowerCase(),status=s.value,shown=0;
+    rows.forEach(function(r){
+      var ok=r.textContent.toLowerCase().indexOf(text)>-1&&(!status||r.textContent.indexOf(status)>-1);
+      r.hidden=!ok; if(ok)shown++;
+    });
+    empty.hidden=shown>0;
+  }
+  q.addEventListener("input",filter); s.addEventListener("change",filter);
+  document.getElementById("orders-clear").addEventListener("click",function(){q.value="";s.value="";filter();q.focus();});
+  var sk=document.getElementById("skeleton-toggle");
+  sk.addEventListener("change",function(){
+    document.getElementById("orders-skeleton").hidden=!sk.checked;
+    document.getElementById("orders-table").style.opacity=sk.checked?".25":"1";
+    if(sk.checked&&window.desireToast)desireToast("Skeleton loading state — layout stays put while data loads.");
+  });
+})();
+</script>
+</body></html>

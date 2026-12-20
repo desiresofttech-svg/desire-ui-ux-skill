@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample — Studio Homepage · Desire UI/UX Skill</title>
+<link rel="stylesheet" href="assets/examples.css">
+<link rel="stylesheet" href="assets/advanced.css">
+<style>
+.hero{padding:4.5rem 2rem 3.5rem;text-align:left;margin-top:1.5rem}
+.hero .inner{max-width:44rem}
+.hero .cta{justify-content:flex-start}
+.hero h1{font-size:clamp(2.4rem,5.5vw,3.9rem);max-width:16ch;margin:1rem 0}
+.hero p{color:var(--text-muted);font-size:1.12rem;max-width:52ch;margin:0 0 1.75rem}
+.cta{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+section.block{padding:3rem 0 0}
+.icon{width:3rem;height:3rem;border-radius:.75rem;background:var(--primary-soft);display:grid;place-items:center;font-size:1.4rem}
+.work{height:9rem;border-radius:.75rem;display:grid;place-items:center;font-size:2.4rem;color:#fff;font-weight:800}
+.price{font-size:2rem;font-weight:800}
+.popular{border:2px solid var(--primary);position:relative}
+</style></head><body>
+<header class="site"><div class="nav">
+  <a class="logo" href="homepage.html">Desire <span>Softtech</span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#pricing">Pricing</a></nav>
+  <a class="btn btn-primary btn-sm" href="auth.html">Start a project</a>
+</div></header>
+
+<main class="wrap">
+  <section class="hero hero-mesh"><div class="inner">
+    <p class="eyebrow" style="white-space:nowrap">Desire Softtech · Chattogram</p>
+    <h1 class="display">Websites and apps, designed <em class="grad-text" style="font-style:italic">properly</em> before they are built.</h1>
+    <p>Most small-business sites fail quietly: slow on a mid-range phone, hard to order from, impossible to update. We start with your customers and your content, sketch the flow on paper, then design and build — with a demo you can tap through every week.</p>
+    <div class="cta"><a class="btn btn-primary btn-lg magnetic" href="auth.html">Start a project</a>
+    <a class="btn btn-ghost btn-lg" href="#work">See recent work</a></div>
+    <p class="muted small" style="margin-top:1.1rem">Reply within 2 working days · First consultation is free, and honest if we are not the right fit</p>
+  </div></section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track">
+    <span>Business websites</span><span>E-commerce</span><span>Android apps</span><span>UI/UX design</span><span>Dashboards</span><span>AI automation</span><span>SEO</span><span>Care &amp; maintenance</span>
+    <span>Business websites</span><span>E-commerce</span><span>Android apps</span><span>UI/UX design</span><span>Dashboards</span><span>AI automation</span><span>SEO</span><span>Care &amp; maintenance</span>
+  </div></div>
+
+  <section class="block" id="services"><style>#services .grid{grid-template-columns:repeat(3,1fr)}@media(max-width:860px){#services .grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){#services .grid{grid-template-columns:1fr}}.work{filter:saturate(.72);font-family:Georgia,serif;letter-spacing:.04em}</style><h2>What we do</h2>
+    <p class="muted">One clear promise per card. No jargon, no feature soup.</p>
+    <div class="grid grid-3">
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg></div><h3>Business websites</h3><p class="muted">Fast, mobile-first sites that turn visitors into customers.</p><a href="#">Learn more →</a></article>
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg></div><h3>Mobile apps</h3><p class="muted">Android and cross-platform apps with offline-first design.</p><a href="#">Learn more →</a></article>
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L21 8H6"/><circle cx="9.5" cy="21" r=".6"/><circle cx="17.5" cy="21" r=".6"/></svg></div><h3>E-commerce</h3><p class="muted">Stores with easy checkout, local payments, and order tracking.</p><a href="#">Learn more →</a></article>
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div><h3>UI/UX design</h3><p class="muted">Research, wireframes, and design systems your developers will thank you for.</p><a href="#">Learn more →</a></article>
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></svg></div><h3>AI automation</h3><p class="muted">Chatbots and workflows that save your team hours every week.</p><a href="#">Learn more →</a></article>
+      <article class="card"><div class="icon" style="color:var(--primary);background:var(--primary-soft)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>SEO &amp; growth</h3><p class="muted">Get found on Google, then keep improving with real data.</p><a href="#">Learn more →</a></article>
+    </div>
+  </section>
+
+  
+  <section class="block reveal" aria-label="About this design system">
+    <div style="display:grid;grid-template-columns:1.2fr 2fr;gap:2rem;align-items:end" class="counter-split">
+      <div><p class="eyebrow">This very page</p><h2 class="display" style="font-size:2rem;margin:0">Built with the open-source system it advertises.</h2>
+      <p class="muted">No framework, no stock photos, no icon font. The numbers on the right are simply what is inside the repository.</p></div>
+      <div class="grid grid-4" style="text-align:left">
+        <div><p style="font-size:2.2rem;font-weight:800;margin:0" class="count-up" data-count-up="6">6</p><p class="muted small">sample pages you can open</p></div>
+        <div><p style="font-size:2.2rem;font-weight:800;margin:0" class="count-up" data-count-up="10">10</p><p class="muted small">UX reference guides</p></div>
+        <div><p style="font-size:2.2rem;font-weight:800;margin:0" class="count-up" data-count-up="44" data-suffix="px">44px</p><p class="muted small">minimum touch target</p></div>
+        <div><p style="font-size:2.2rem;font-weight:800;margin:0" class="count-up" data-count-up="0">0</p><p class="muted small">dependencies, trackers, build steps</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="work"><h2>Recent work</h2>
+    <div class="grid grid-3">
+      <article class="card tilt reveal"><div class="work" style="background:linear-gradient(135deg,#2e5e57,#173f3a)">MC</div><h3>Mr. Clean</h3><p class="muted">Cleaning service booking with online scheduling and payments.</p><span class="badge badge-primary">Web app</span></article>
+      <article class="card tilt reveal"><div class="work" style="background:linear-gradient(135deg,#6b4a5a,#3d2b34)">TS</div><h3>TechShaj</h3><p class="muted">Tech store with one-page checkout and mobile payment.</p><span class="badge badge-accent">E-commerce</span></article>
+      <article class="card tilt reveal"><div class="work" style="background:linear-gradient(135deg,#8a5a33,#5c3a1e)">TQ</div><h3>Teeqid</h3><p class="muted">Brand site and dashboard for a growing startup.</p><span class="badge badge-warning">Branding</span></article>
+    </div>
+  </section>
+
+  <section class="block" id="process"><h2>How we work</h2>
+    <div class="grid grid-4">
+      <article class="card"><span class="badge badge-primary">Step 1</span><h3>Discover</h3><p class="muted">Goals, users, and competitors — before any pixels.</p></article>
+      <article class="card"><span class="badge badge-primary">Step 2</span><h3>Design</h3><p class="muted">Wireframes to polished UI, reviewed with you weekly.</p></article>
+      <article class="card"><span class="badge badge-primary">Step 3</span><h3>Build</h3><p class="muted">Clean code, tested on real phones and slow networks.</p></article>
+      <article class="card"><span class="badge badge-primary">Step 4</span><h3>Grow</h3><p class="muted">Launch, measure, and improve with real user data.</p></article>
+    </div>
+  </section>
+
+  <section class="block" id="pricing"><h2>Care plans, after launch</h2>
+    <p class="muted">Sample pricing — replace with your own. Project work is quoted per scope.</p>
+    <p class="billing-toggle"><span>Monthly</span>
+      <label class="switch"><input type="checkbox" data-billing-toggle aria-label="Toggle yearly billing"><span class="track"></span></label>
+      <span>Yearly <span class="badge badge-success">2 months free</span></span></p>
+    <p class="muted small" data-billing-note>per month, billed monthly</p>
+    <div class="grid grid-3">
+      <article class="card"><h3>Essential</h3><p class="price price-amount" data-monthly="৳4,900" data-yearly="৳49,000">৳4,900</p><p class="muted">Hosting checks, backups, small text and photo updates.</p><a class="btn btn-ghost" href="auth.html" style="width:100%">Choose Essential</a></article>
+      <article class="card popular"><span class="badge badge-primary">Most popular</span><h3>Growth</h3><p class="price price-amount" data-monthly="৳14,500" data-yearly="৳1,45,000">৳14,500</p><p class="muted">Everything in Essential, plus a monthly improvement sprint.</p><a class="btn btn-primary" href="auth.html" style="width:100%">Choose Growth</a></article>
+      <article class="card"><h3>Custom</h3><p class="price">Let's talk</p><p class="muted">Apps, SaaS, and AI automation, scoped with you.</p><a class="btn btn-ghost" href="auth.html" style="width:100%">Book a call</a></article>
+    </div>
+  </section>
+
+  
+  <section class="block reveal"><p class="eyebrow">Kind words</p><h2 class="display">What working together feels like</h2>
+    <div class="carousel card" data-carousel style="padding:0">
+      <div class="carousel-track">
+        <figure class="carousel-slide"><blockquote style="font-size:1.3rem;max-width:34ch;margin:auto">“They showed us the checkout on a real phone before writing code. Two steps disappeared that week.”</blockquote><figcaption class="muted small" style="margin-top:1rem">Sample quote — placeholder text, replace with a real client</figcaption></figure>
+        <figure class="carousel-slide"><blockquote style="font-size:1.3rem;max-width:34ch;margin:auto">“Weekly demos meant no surprises at launch. The site loads fast even on our customers' older phones.”</blockquote><figcaption class="muted small" style="margin-top:1rem">Sample quote — placeholder text, replace with a real client</figcaption></figure>
+        <figure class="carousel-slide"><blockquote style="font-size:1.3rem;max-width:34ch;margin:auto">“Plain language, clear prices, and they told us what not to build. That saved us real money.”</blockquote><figcaption class="muted small" style="margin-top:1rem">Sample quote — placeholder text, replace with a real client</figcaption></figure>
+      </div>
+      <div style="display:flex;justify-content:center;gap:.5rem;padding-bottom:.5rem">
+        <button class="btn btn-ghost btn-sm" data-carousel-prev aria-label="Previous quote">←</button>
+        <button class="btn btn-ghost btn-sm" data-carousel-next aria-label="Next quote">→</button>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </section>
+
+  <section class="block reveal"><h2>Questions people actually ask</h2>
+    <div class="accordion">
+      <details><summary>How long does a small business website take?</summary><p class="acc-body">Usually two to four weeks once content is ready. The slow part is rarely code — it is photos, prices, and decisions. We give you a short checklist on day one.</p></details>
+      <details><summary>Can I update the site myself?</summary><p class="acc-body">Yes. We build an editing flow you can use from your phone, and record a short Bangla walkthrough for your team.</p></details>
+      <details><summary>What if I already have a site?</summary><p class="acc-body">We audit it first — speed, mobile layout, ordering flow — and fix the highest-impact problems before suggesting a rebuild.</p></details>
+      <details><summary>Do you work outside Bangladesh?</summary><p class="acc-body">Yes, remotely. Weekly demos and written updates keep time zones painless.</p></details>
+    </div>
+  </section>
+
+  <section class="block"><article class="card glass" style="text-align:center;padding:2.5rem">
+    <h2>Have an idea? Let's design it properly.</h2>
+    <p class="muted">Free 30-minute consultation. No pressure, honest advice.</p>
+    <a class="btn btn-primary btn-lg" href="auth.html">Start a project</a>
+  </article></section>
+</main>
+
+<footer class="site"><div class="wrap" style="display:flex;gap:2rem;flex-wrap:wrap">
+  <div><a class="logo" href="homepage.html">Desire <span>Softtech</span></a><p class="muted small">Sample homepage from the Desire UI/UX Skill (MIT).</p></div>
+  <nav aria-label="Footer" style="margin-left:auto;display:flex;gap:1.25rem;flex-wrap:wrap">
+    <a href="#services">Services</a><a href="#work">Work</a><a href="dashboard.html">Dashboard</a><a href="components.html">Components</a><a href="playground.html">Playground</a><a href="ecommerce.html">E-commerce</a>
+  </nav>
+</div></footer>
+<script src="assets/advanced.js" defer></script>
+</body></html>

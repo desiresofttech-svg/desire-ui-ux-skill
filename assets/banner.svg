@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Desire UI/UX Skill">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <!-- abstract wireframe cards (original artwork) -->
+  <g fill="none" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="2">
+    <rect x="790" y="60" width="150" height="240" rx="18"/>
+    <rect x="965" y="60" width="150" height="240" rx="18" stroke="#2dd4bf"/>
+    <line x1="815" y1="110" x2="915" y2="110"/>
+    <line x1="815" y1="140" x2="885" y2="140"/>
+    <rect x="815" y="170" width="100" height="34" rx="17" fill="url(#accent)" stroke="none"/>
+    <circle cx="1040" cy="120" r="26"/>
+    <line x1="990" y1="185" x2="1090" y2="185"/>
+    <line x1="990" y1="215" x2="1060" y2="215"/>
+    <line x1="990" y1="245" x2="1090" y2="245"/>
+  </g>
+  <text x="70" y="140" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Desire UI/UX Skill</text>
+  <text x="72" y="195" font-family="system-ui, sans-serif" font-size="27" fill="#cbd5e1">Professional-grade UX process for AI coding agents</text>
+  <rect x="72" y="225" width="430" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="285" font-family="system-ui, sans-serif" font-size="21" fill="#94a3b8">Research · Design System · Accessibility · Audit · MIT</text>
+</svg>

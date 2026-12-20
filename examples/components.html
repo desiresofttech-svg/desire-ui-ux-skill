@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample — Components · Desire UI/UX Skill</title>
+<link rel="stylesheet" href="assets/examples.css">
+<link rel="stylesheet" href="assets/advanced.css">
+<style>
+section.block{padding:2.5rem 0 0}.row{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.tabs{display:flex;gap:.5rem;border-bottom:2px solid var(--border)}
+.tabs button{border:0;background:none;font:inherit;font-weight:700;padding:.7rem 1rem;cursor:pointer;color:var(--text-muted)}
+.tabs button[aria-selected="true"]{color:var(--primary);box-shadow:inset 0 -3px var(--primary)}
+.product-img{height:8rem;border-radius:.75rem;background:linear-gradient(135deg,#a8742c,#7c4a1e);display:grid;place-items:center;font-size:2.6rem}
+dialog{border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;max-width:24rem;width:92%}
+dialog::backdrop{background:rgb(15 23 42/.55)}
+.toast{position:fixed;right:1rem;bottom:1rem;background:#0f172a;color:#fff;padding:1rem 1.25rem;border-radius:.75rem;box-shadow:var(--shadow)}
+</style></head><body>
+<header class="site"><div class="nav">
+  <a class="logo" href="homepage.html">Desire <span>UI/UX</span></a>
+  <nav aria-label="Main"><a href="homepage.html">Homepage</a><a href="dashboard.html">Dashboard</a><a href="auth.html">Login / Register</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section style="padding-top:2.5rem"><span class="badge badge-accent">Component library</span>
+    <h1 style="font-size:2.2rem">Buttons, cards, tables &amp; more</h1>
+    <p class="muted">Every component below uses the same tokens. Copy the HTML, keep the class names, change the colours in one place.</p>
+  </section>
+
+  <section class="block"><h2>Buttons</h2>
+    <div class="card"><div class="row">
+      <button class="btn btn-primary">Primary</button><button class="btn btn-accent">Accent</button>
+      <button class="btn btn-ghost">Ghost</button><button class="btn btn-soft">Soft</button>
+      <button class="btn btn-danger">Delete</button><button class="btn btn-primary" disabled>Disabled</button>
+    </div><div class="row" style="margin-top:1rem">
+      <button class="btn btn-primary btn-sm">Small</button><button class="btn btn-primary">Medium</button>
+      <button class="btn btn-primary btn-lg">Large</button>
+      <button class="btn btn-ghost">Download</button><button class="btn btn-ghost" aria-label="Settings">Settings</button>
+    </div><p class="muted small">One primary action per view. Minimum touch target 44px. Disabled state explains itself nearby.</p></div>
+  </section>
+
+  <section class="block"><h2>Cards</h2><div class="grid grid-3">
+    <article class="card"><div class="product-img" style="color:#fff;font-size:1.1rem;font-weight:800;letter-spacing:.08em">HONEY · 500g</div><h3>Organic Honey 500g</h3>
+      <p class="muted">Sample product — rating placeholder</p><p><strong style="font-size:1.3rem">৳650</strong> <s class="muted">৳800</s> <span class="badge badge-danger">-19%</span></p>
+      <button class="btn btn-primary" style="width:100%">Add to cart</button></article>
+    <article class="card" style="text-align:center"><div class="avatar" style="margin:auto;width:4rem;height:4rem;font-size:1.3rem">ZR</div>
+      <h3>Md. Ziaur Rahman</h3><p class="muted">Founder, Desire Softtech</p>
+      <div class="row" style="justify-content:center"><span class="badge badge-primary">UI/UX</span><span class="badge badge-accent">Apps</span><span class="badge badge-warning">SEO</span></div>
+      <button class="btn btn-ghost" style="width:100%;margin-top:1rem">View profile</button></article>
+    <article class="card"><p class="muted" style="margin:0">Monthly revenue</p>
+      <p style="font-size:2rem;font-weight:800;margin:.3rem 0">৳4,82,300</p>
+      <div class="progress"><i style="width:72%"></i></div>
+      <p class="muted small">72% of ৳6,70,000 goal · <span style="color:var(--success);font-weight:700">▲ 12.4%</span></p></article>
+  </div></section>
+
+  <section class="block"><h2>Table</h2>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Product</th><th>Category</th><th>Status</th><th class="num">Stock</th><th class="num">Price</th><th></th></tr></thead>
+      <tbody>
+        <tr><td>Organic Honey 500g</td><td>Food</td><td><span class="badge badge-success">In stock</span></td><td class="num">342</td><td class="num">৳650</td><td><a href="#">Edit</a></td></tr>
+        <tr><td>Mustard Oil 1L</td><td>Food</td><td><span class="badge badge-warning">Low stock</span></td><td class="num">18</td><td class="num">৳420</td><td><a href="#">Edit</a></td></tr>
+        <tr><td>Handloom Saree</td><td>Fashion</td><td><span class="badge badge-danger">Out of stock</span></td><td class="num">0</td><td class="num">৳2,450</td><td><a href="#">Edit</a></td></tr>
+        <tr><td>Wireless Earbuds</td><td>Tech</td><td><span class="badge badge-success">In stock</span></td><td class="num">129</td><td class="num">৳1,899</td><td><a href="#">Edit</a></td></tr>
+      </tbody></table></div>
+    <div class="row" style="margin-top:1rem"><button class="btn btn-ghost btn-sm">← Prev</button>
+      <button class="btn btn-primary btn-sm" aria-current="page">1</button><button class="btn btn-ghost btn-sm">2</button>
+      <button class="btn btn-ghost btn-sm">3</button><button class="btn btn-ghost btn-sm">Next →</button>
+      <span class="muted small">Showing 1–4 of 128 products</span></div>
+  </section>
+
+  <section class="block"><h2>Form controls</h2><div class="card">
+    <div class="grid grid-2">
+      <div><label for="c-name">Your name</label><input id="c-name" placeholder="Full name"></div>
+      <div><label for="c-cat">Category</label><select id="c-cat"><option>Website</option><option>Mobile app</option><option>E-commerce</option><option>UI/UX design</option></select></div>
+      <div><label for="c-budget">Budget (৳)</label><input id="c-budget" type="number" placeholder="50000"><p class="hint">A rough range is fine.</p></div>
+      <div><label for="c-date">Preferred start date</label><input id="c-date" type="date"></div>
+    </div>
+    <label for="c-msg">Tell us about your project</label>
+    <textarea id="c-msg" rows="3" placeholder="What are you building, and who is it for?"></textarea>
+    <div class="row" style="margin-top:1rem"><button class="btn btn-primary" id="toast-btn">Send request</button>
+    <button class="btn btn-ghost" id="modal-btn">Open modal</button></div>
+  </div></section>
+
+  <section class="block"><h2>Alerts, badges &amp; tabs</h2>
+    <div class="grid grid-2">
+      <div class="alert alert-success"><strong>Saved.</strong> Your changes are live.</div>
+      <div class="alert alert-warning"><strong>Almost full.</strong> 90% of storage used.</div>
+      <div class="alert alert-danger"><strong>Payment failed.</strong> Check your card and try again.</div>
+      <div class="alert alert-info"><strong>New version.</strong> Refresh to update.</div>
+    </div>
+    <div class="card" style="margin-top:1rem">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true">Overview</button>
+        <button role="tab" aria-selected="false">Reviews (212)</button>
+        <button role="tab" aria-selected="false">Shipping</button>
+      </div>
+      <p class="muted">Tabs keep related content together without a page reload. The selected tab is obvious by colour <em>and</em> underline.</p>
+      <div class="row"><span class="badge badge-primary">Primary</span><span class="badge badge-accent">Accent</span>
+      <span class="badge badge-success">Success</span><span class="badge badge-warning">Warning</span><span class="badge badge-danger">Danger</span></div>
+    </div>
+  </section>
+
+  
+  <section class="block"><p class="eyebrow">Advanced layer</p><h2>Effects with a job to do</h2>
+    <p class="muted">Everything below is vanilla CSS/JS from <code>assets/advanced.css</code> and
+    <code>assets/advanced.js</code>. Press <span class="kbd">Ctrl</span> + <span class="kbd">K</span> anywhere on this page.</p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Command palette</h3>
+        <p class="muted">Keyboard-first navigation for power users. Arrow keys move, Enter runs, Esc closes.</p>
+        <button class="btn btn-primary" data-cmdk-open>Open palette <span class="kbd">Ctrl K</span></button>
+        <h3 style="margin-top:1.5rem">Colour themes</h3>
+        <p class="muted">One variable swap re-skins every component on the page.</p>
+        <div class="palette-row">
+          <button class="swatch" data-palette-btn="" aria-pressed="true" aria-label="Teal theme" style="background:#0e5f56"></button>
+          <button class="swatch" data-palette-btn="violet" aria-pressed="false" aria-label="Violet theme" style="background:#7c3aed"></button>
+          <button class="swatch" data-palette-btn="emerald" aria-pressed="false" aria-label="Emerald theme" style="background:#047857"></button>
+          <button class="swatch" data-palette-btn="sunset" aria-pressed="false" aria-label="Sunset theme" style="background:#c2410c"></button>
+          <label class="switch"><input type="checkbox" data-theme-toggle aria-label="Dark mode"><span class="track"></span>Dark</label>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Switches &amp; range</h3>
+        <p><label class="switch"><input type="checkbox" checked><span class="track"></span>Email notifications</label></p>
+        <p><label class="switch"><input type="checkbox"><span class="track"></span>Weekly summary</label></p>
+        <label for="adv-range">Price ceiling — <output id="adv-range-out">৳50,000</output></label>
+        <input id="adv-range" type="range" min="5000" max="150000" step="1000" value="50000">
+        <h3 style="margin-top:1.25rem">Skeleton loading</h3>
+        <div class="skeleton" style="height:1.1rem;width:55%"></div>
+        <div class="skeleton" style="height:1.1rem;width:85%;margin-top:.6rem"></div>
+        <div class="skeleton" style="height:1.1rem;width:70%;margin-top:.6rem"></div>
+      </div>
+      <div class="card">
+        <h3>OTP inputs</h3>
+        <p class="muted">Auto-advance, paste-to-fill, backspace steps back.</p>
+        <div class="otp"><input inputmode="numeric" aria-label="Digit 1"><input inputmode="numeric" aria-label="Digit 2"><input inputmode="numeric" aria-label="Digit 3"><input inputmode="numeric" aria-label="Digit 4"></div>
+        <h3 style="margin-top:1.5rem">Stepper</h3>
+        <ol class="stepper"><li class="done" data-step="✓">Cart</li><li class="current" data-step="2">Delivery</li><li data-step="3">Payment</li><li data-step="4">Done</li></ol>
+      </div>
+      <div class="card">
+        <h3>Timeline</h3>
+        <ul class="timeline">
+          <li class="done"><strong>Order placed</strong><br><span class="muted small">Mon 15 Dec, 10:42 — payment confirmed</span></li>
+          <li class="done"><strong>Packed</strong><br><span class="muted small">Tue 16 Dec, 16:05 — 2 items, 1.4 kg</span></li>
+          <li><strong>Out for delivery</strong><br><span class="muted small">Expected Thu 18 Dec, before 6 pm</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid grid-2" style="margin-top:1rem">
+      <div>
+        <h3>Accordion</h3>
+        <div class="accordion">
+          <details open><summary>What does the audit cover?</summary><p class="acc-body">Speed, mobile layout, checkout flow, and accessibility — scored, with the five highest-impact fixes first.</p></details>
+          <details><summary>How are prices quoted?</summary><p class="acc-body">Fixed price per scope, in writing, before work starts. Changes are quoted before they are built.</p></details>
+          <details><summary>Can you work with our developer?</summary><p class="acc-body">Yes — tokens, component specs, and handoff notes are part of every design delivery.</p></details>
+        </div>
+      </div>
+      <div>
+        <h3>Pricing toggle</h3>
+        <div class="card">
+          <p class="billing-toggle"><span>Monthly</span>
+            <label class="switch"><input type="checkbox" data-billing-toggle aria-label="Toggle yearly billing"><span class="track"></span></label>
+            <span>Yearly</span></p>
+          <p style="font-size:2rem;font-weight:800;margin:.4rem 0" class="price-amount" data-monthly="৳14,500" data-yearly="৳1,45,000">৳14,500</p>
+          <p class="muted small" data-billing-note>per month, billed monthly</p>
+          <button class="btn btn-primary" onclick="desireToast('Sample only — no checkout here.')">Choose Growth</button>
+        </div>
+        <h3 style="margin-top:1.25rem">Glass panel</h3>
+        <div class="hero-mesh" style="padding:1.5rem"><div class="glass" style="padding:1.25rem">
+          <strong>Glass over a quiet gradient.</strong>
+          <p class="muted" style="margin:.4rem 0 0">Used sparingly — one panel, not a whole page of frosted boxes.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-bottom:3rem"><h2>Empty state</h2>
+    <div class="card" style="text-align:center;padding:2.5rem">
+      <div class="eyebrow">Empty state</div><h3>No orders yet</h3>
+      <p class="muted">When customers place orders, they will appear here.</p>
+      <button class="btn btn-primary">Share your store link</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="demo-modal" aria-labelledby="modal-title">
+  <h2 id="modal-title">Delete this item?</h2>
+  <p class="muted">This cannot be undone. The item will be removed from your store.</p>
+  <div class="row" style="justify-content:flex-end">
+    <button class="btn btn-ghost" id="modal-cancel">Cancel</button>
+    <button class="btn btn-danger" id="modal-delete">Yes, delete</button>
+  </div>
+</dialog>
+<div class="toast" id="toast" hidden>Request sent. We reply within 2 working days.</div>
+<script>
+const modal=document.getElementById("demo-modal");
+document.getElementById("modal-btn").addEventListener("click",()=>modal.showModal());
+document.getElementById("modal-cancel").addEventListener("click",()=>modal.close());
+document.getElementById("modal-delete").addEventListener("click",()=>modal.close());
+document.getElementById("toast-btn").addEventListener("click",()=>{
+  const t=document.getElementById("toast");t.hidden=false;setTimeout(()=>t.hidden=true,4000);
+});
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected","false"));
+  b.setAttribute("aria-selected","true");
+}));
+</script>
+<script src="assets/advanced.js" defer></script>
+<script>
+var r=document.getElementById("adv-range");
+if(r)r.addEventListener("input",function(){
+  document.getElementById("adv-range-out").textContent="\u09F3"+Number(r.value).toLocaleString("en-IN");
+});
+</script>
+</body></html>

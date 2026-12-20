@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample — Login &amp; Register · Desire UI/UX Skill</title>
+<link rel="stylesheet" href="assets/examples.css">
+<link rel="stylesheet" href="assets/advanced.css">
+<style>
+.auth{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:62rem;margin:3rem auto;padding:0 1rem;align-items:start}
+.tabs{display:flex;background:var(--muted-bg);border-radius:var(--radius-full);padding:.3rem;margin-bottom:1rem}
+.tabs button{flex:1;border:0;background:transparent;font:inherit;font-weight:700;padding:.6rem;border-radius:var(--radius-full);cursor:pointer;color:var(--text-muted)}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
+.social{display:grid;gap:.6rem;margin:1rem 0}
+.divider{display:flex;align-items:center;gap:1rem;color:var(--text-muted);font-size:.875rem;margin:1.25rem 0}
+.divider::before,.divider::after{content:"";flex:1;border-top:1px solid var(--border)}
+.check{display:flex;gap:.6rem;align-items:flex-start;margin-top:1rem}
+.check input{width:1.25rem;height:1.25rem;min-height:auto;margin-top:.2rem}
+.pw{display:flex;gap:.5rem}.pw input{flex:1}
+@media(max-width:760px){.auth{grid-template-columns:1fr}}
+</style></head><body>
+<header class="site"><div class="nav">
+  <a class="logo" href="homepage.html">Desire <span>Softtech</span></a>
+  <nav aria-label="Main"><a href="homepage.html">Home</a><a href="dashboard.html">Dashboard</a><a href="components.html">Components</a></nav>
+</div></header>
+
+<main class="auth">
+  <!-- LOGIN -->
+  <section class="card" aria-labelledby="login-title">
+    <h1 id="login-title" style="font-size:1.6rem">Log in</h1>
+    <p class="muted">Your orders, invoices, and project demos are behind this door.</p>
+    <div class="social">
+      <button class="btn btn-ghost" type="button">Continue with Google</button>
+      <button class="btn btn-ghost" type="button">Continue with Facebook</button>
+    </div>
+    <div class="divider">or with email</div>
+    <form id="login-form" novalidate>
+      <label for="login-email">Email</label>
+      <input id="login-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <p class="error" id="login-email-error" hidden>Enter a valid email, like you@example.com.</p>
+      <label for="login-password">Password</label>
+      <div class="pw"><input id="login-password" type="password" autocomplete="current-password" placeholder="Your password" required>
+      <button class="btn btn-ghost" type="button" data-toggle="login-password" aria-label="Show password">Show</button></div>
+      <div class="check"><input id="remember" type="checkbox"><label for="remember" style="margin:0;font-weight:500">Remember me on this device</label>
+      <a href="#" style="margin-left:auto">Forgot password?</a></div>
+      <button class="btn btn-primary" type="submit" style="width:100%;margin-top:1.25rem">Log in</button>
+      <p class="hint" id="login-ok" hidden>Demo only — no real login happens here.</p>
+    </form>
+  </section>
+
+  <!-- REGISTER -->
+  <section class="card" aria-labelledby="register-title">
+    <h1 id="register-title" style="font-size:1.6rem">Create your account</h1>
+    <p class="muted">Free to start. No card required.</p>
+    <form id="register-form" novalidate>
+      <label for="reg-name">Full name</label>
+      <input id="reg-name" type="text" autocomplete="name" placeholder="e.g. Md. Ziaur Rahman" required>
+      <label for="reg-email">Email</label>
+      <input id="reg-email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <p class="error" id="reg-email-error" hidden>That email does not look complete.</p>
+      <label for="reg-phone">Mobile (optional)</label>
+      <input id="reg-phone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX">
+      <p class="hint">Only for order updates. Never shared.</p>
+      <label for="reg-password">Create password</label>
+      <div class="pw"><input id="reg-password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required>
+      <button class="btn btn-ghost" type="button" data-toggle="reg-password" aria-label="Show password">Show</button></div>
+      <div class="progress" style="margin-top:.6rem" aria-hidden="true"><i id="pw-meter" style="width:10%"></i></div>
+      <p class="hint" id="pw-hint">Use 8+ characters with a number and a symbol.</p>
+      <div class="check"><input id="terms" type="checkbox" required>
+      <label for="terms" style="margin:0;font-weight:500">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label></div>
+      <button class="btn btn-accent" type="submit" style="width:100%;margin-top:1.25rem">Create account</button>
+      <p class="hint" id="reg-ok" hidden>Demo only — nothing was submitted or stored.</p>
+    </form>
+  </section>
+
+  <section class="card" style="grid-column:1/-1" aria-labelledby="otp-title">
+    <p class="eyebrow">Step 2 of 2</p>
+    <h2 id="otp-title" style="margin-top:0">Enter the 6-digit code</h2>
+    <ol class="stepper" style="max-width:26rem;margin:1rem 0 1.5rem">
+      <li class="done" data-step="✓">Account</li>
+      <li class="current" data-step="2">Verify</li>
+      <li data-step="3">Done</li>
+    </ol>
+    <p class="muted">We sent a code to <strong>01••• •••482</strong>. It expires in 5 minutes.
+    Paste works, backspace steps back, and the boxes advance on their own.</p>
+    <div class="otp" id="otp-boxes">
+      <input inputmode="numeric" autocomplete="one-time-code" aria-label="Digit 1">
+      <input inputmode="numeric" aria-label="Digit 2"><input inputmode="numeric" aria-label="Digit 3">
+      <input inputmode="numeric" aria-label="Digit 4"><input inputmode="numeric" aria-label="Digit 5">
+      <input inputmode="numeric" aria-label="Digit 6">
+    </div>
+    <div style="display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.25rem;align-items:center">
+      <button class="btn btn-primary" id="otp-verify">Verify code</button>
+      <button class="btn btn-ghost" id="otp-resend">Resend code</button>
+      <span class="muted small" id="otp-status">Demo: any 6 digits will pass.</span>
+    </div>
+  </section>
+</main>
+<p class="muted small" style="text-align:center;padding:0 1rem 3rem">Labels stay visible, errors explain the fix, entered data is never cleared. Sample from the Desire UI/UX Skill (MIT).</p>
+
+<script>
+document.querySelectorAll("[data-toggle]").forEach(b=>b.addEventListener("click",()=>{
+  const i=document.getElementById(b.dataset.toggle);
+  i.type=i.type==="password"?"text":"password"; i.focus();
+}));
+const emailOk=v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
+document.getElementById("login-form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const em=document.getElementById("login-email"),err=document.getElementById("login-email-error");
+  err.hidden=emailOk(em.value); if(!err.hidden){em.focus();return;}
+  document.getElementById("login-ok").hidden=false;
+});
+document.getElementById("register-form").addEventListener("submit",e=>{
+  e.preventDefault();
+  const em=document.getElementById("reg-email"),err=document.getElementById("reg-email-error");
+  err.hidden=emailOk(em.value); if(!err.hidden){em.focus();return;}
+  document.getElementById("reg-ok").hidden=false;
+});
+document.getElementById("reg-password").addEventListener("input",e=>{
+  const v=e.target.value;let s=0;
+  if(v.length>=8)s+=40; if(/\d/.test(v))s+=30; if(/[^A-Za-z0-9]/.test(v))s+=30;
+  document.getElementById("pw-meter").style.width=Math.max(10,s)+"%";
+  document.getElementById("pw-hint").textContent=s>=100?"Strong password ✓":s>=70?"Good — add a symbol to make it strong.":"Use 8+ characters with a number and a symbol.";
+});
+</script>
+<script src="assets/advanced.js" defer></script>
+<script>
+document.getElementById("otp-verify").addEventListener("click",function(){
+  var code=[].map.call(document.querySelectorAll("#otp-boxes input"),function(i){return i.value;}).join("");
+  var st=document.getElementById("otp-status");
+  if(code.length<6){st.textContent="Enter all 6 digits — "+(6-code.length)+" to go.";return;}
+  st.textContent="Verified (demo). In production this checks the code server-side.";
+  if(window.desireToast)desireToast("Phone verified. Welcome aboard.");
+});
+document.getElementById("otp-resend").addEventListener("click",function(){
+  document.getElementById("otp-status").textContent="A new code was sent (demo). Wait 30 seconds before resending again.";
+});
+</script>
+</body></html>
